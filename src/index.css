@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+
+.bg-hero {
+  background-image: linear-gradient(270deg, #F4F8FF 100%, #FFFFFF 0%);
+}
+body{
+    font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+}
