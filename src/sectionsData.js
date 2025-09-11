@@ -1,7 +1,8 @@
 // src/sectionsData.js
 import { RiFilter3Fill } from "react-icons/ri"; // example funnel icon for titles
+import memberImage from "./assets/member.png"; 
 
-export const sections = [
+export const sections = [ 
   {
     image:
       "https://images.leadconnectorhq.com/image/f_webp/q_80/r_640/u_https://assets.cdn.filesafe.space/knES3eSWYIsc5YSZ3YLl/media/679bfc705c4a9663a555b765.png",
@@ -47,8 +48,7 @@ export const sections = [
     ]
   },
   {
-    image:
-      "https://images.leadconnectorhq.com/image/f_webp/q_80/r_640/u_https://assets.cdn.filesafe.space/knES3eSWYIsc5YSZ3YLl/media/679bff572d99e104c956b926.png",
+    image: memberImage,
     icon: RiFilter3Fill,
     title: "Create Membership Areas",
     intro:

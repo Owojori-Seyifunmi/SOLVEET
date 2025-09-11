@@ -15,7 +15,7 @@ export default function AlternatingSection({
   return (
     <section className="bg-[#e6e6e6] py-20">
       <div
-        className={`max-w-7xl mx-auto px-14 grid md:grid-cols-2 gap-10 items-center ${
+        className={`max-w-7xl mx-auto px-6 md:px-12 grid md:grid-cols-2 gap-10 items-center ${
           imageRight ? "md:[direction:rtl]" : ""
         }`}
       >

@@ -5,13 +5,13 @@ import DemoImage from "../assets/demoimage.png";
 export default function GrowBusinessSection() {
   return (
     <section className="py-16">
-      <div className="mx-auto max-w-7xl px-6 grid gap-12 lg:grid-cols-2 items-center">
+      <div className="mx-auto md:max-w-7xl px grid gap-12 lg:grid-cols-2 items-center">
         {/* LEFT: image & watch demo */}
         <div>
           <a href="#" className="mb-4 inline-flex items-center gap-2 text-blue-600 hover:underline"> <FiDownload className="text-lg" /> Watch Demo </a>
 
-          <div className="overflow-hidden rounded-2xl border border-gray-200 shadow">
-            <img src={DemoImage} alt="HighLevel Demo" className="w-full object-cover" />
+          <div className="overflow-hidden rounded-2xl border border-gray-200 shadow max-w-full sm:max-w-md lg:max-w-2xl mx-auto">
+            <img src={DemoImage} alt="Solveet Demo" className="w-full h-auto object-cover" />
           </div>
         </div>
 
@@ -26,7 +26,7 @@ export default function GrowBusinessSection() {
             marketing goals. Currently serving:
           </p>
 
-          <div className="mt-8 flex justify-between  gap-4">
+          <div className="mt-8 flex justify-between  gap-4 flex-col">
             {/* Box 1 */}
             <div className="rounded-xl border border-gray-200 bg-gray-50 p-6 text-center">
               <div className="text-3xl font-extrabold text-[#10243c]">

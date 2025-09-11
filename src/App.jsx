@@ -8,8 +8,8 @@ import HeroBadge from "./components/HeroBadge.jsx";
 import HeroTitle from "./components/HeroTitle.jsx";
 import CTAButton from "./components/CTAButton.jsx";
 
-import SolveetSection from "./components/SolveetSection.jsx";
 import GrowBusinessSection from "./components/GrowBusinessSection.jsx";
+import SolveetSection from "./components/SolveetSection.jsx";
 import MarketingEngineSection from "./components/arketingEngineSection.jsx";
 import CaptureLeadsSection from "./components/CaptureLeadsSection.jsx";
 
@@ -74,7 +74,7 @@ export default function App() {
 
       <PopupForm isOpen={open} onClose={() => setOpen(false)} />
 
-      <div className="mx-auto max-w-7xl px-14 ">
+      <div className="mx-auto max-w-7xl px-6 md:px-12">
         <Header />
 
         <main className="grid items-center gap-12 py-8 lg:grid-cols-2">

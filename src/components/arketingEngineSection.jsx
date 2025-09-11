@@ -5,7 +5,7 @@ import CTAButton from "./CTAButton"; // your existing button component
 export default function MarketingEngineSection() {
   return (
     <section className="bg-[#e6e6e6] py-20">
-      <div className="max-w-7xl mx-auto px-14 grid md:grid-cols-2 gap-10 items-center">
+      <div className="max-w-7xl mx-auto px-6 md:px-12 grid md:grid-cols-2 gap-10 items-center">
         {/* --- left image --- */}
         <div className="flex justify-center mt-[-100px]">
           <img

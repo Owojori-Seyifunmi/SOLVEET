@@ -6,7 +6,7 @@ import CTAButton from "./CTAButton";
 export default function CaptureLeadsSection() {
   return (
     <section className="bg-[#e6e6e6] py-20">
-      <div className="max-w-7xl mx-auto px-14 grid md:grid-cols-2 gap-10 items-center">
+      <div className="max-w-7xl mx-auto px-6 md:px-12 grid md:grid-cols-2 gap-10 items-center">
         {/* --- left text --- */}
         <div className="space-y-6">
           {/* Title with funnel icon */}

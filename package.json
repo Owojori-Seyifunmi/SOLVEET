@@ -12,8 +12,7 @@
     "deploy": "gh-pages -d dist"
 
   },
-  "homepage": "https://Owojori-Seyifunmi.github.io/SOLVEET"
-,
+
   "dependencies": {
     "@tailwindcss/vite": "^4.1.13",
     "react": "^19.1.1",
